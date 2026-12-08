@@ -1,8 +1,7 @@
 <h1 align="center">Olá! Sejam bem vindos ao meu GitHub!</h1>
 
 ###
-<p> .
-</p>
+<p style="text-align: center;"> .</p>
 
 ###
 
